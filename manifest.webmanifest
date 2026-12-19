@@ -1,7 +1,7 @@
 {
-  "name": "Program Latihan Zain",
-  "short_name": "Latihan Zain",
-  "description": "Program latihan sepak bola Zain: jadwal harian, video, progres, dan alat latihan.",
+  "name": "ZBR 95 Player Development System",
+  "short_name": "ZBR 95",
+  "description": "ZBR 95 Player Development System: program latihan sepak bola Zain: jadwal harian, video, progres, dan alat latihan.",
   "lang": "id",
   "start_url": "./",
   "scope": "./",

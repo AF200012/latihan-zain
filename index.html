@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Latihan Zain">
+<meta name="apple-mobile-web-app-title" content="ZBR 95">
 <script>
 /* Penghubung aplikasi (PWA) ke Google Sheet lewat Apps Script. */
 (function(){
@@ -57,7 +57,7 @@
 </script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Program 30 Hari Zain</title>
+<title>ZBR 95 Player Development System</title>
 <style>
 :root{--hijau:#0F7B4B;--hijau2:#E6F4EC;--biru:#1D4E89;--biru2:#E8F0FA;--oranye:#E67E22;--merah:#C0392B;--kuning:#F1C40F;--abu:#F4F5F7;--garis:#E3E6EA;--teks:#1E2329;--muda:#6B7280;--r:14px}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -248,10 +248,12 @@ button:active{transform:scale(.97)}
 .ios-tip{position:fixed;left:12px;right:12px;bottom:calc(92px + env(safe-area-inset-bottom));z-index:60;background:#1E2329;color:#fff;border-radius:16px;padding:14px 16px;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.25);display:none}
 .ios-tip button{float:right;background:none;border:0;color:#9fe0bd;font-weight:700;font-size:14px}
 @media (display-mode:standalone){header{border-radius:0 0 22px 22px}}
+header .pds{display:block;font-size:10.5px;letter-spacing:1.6px;font-weight:700;opacity:.85;margin-top:1px}
+.splash .pds{margin-top:4px;font-size:12px;letter-spacing:2px;font-weight:700;opacity:.9}
 </style>
 </head>
 <body>
-<div class="splash" id="splash"><img src="icon-192.png" alt=""><b>Program Latihan Zain</b><small>Memuat...</small></div>
+<div class="splash" id="splash"><img src="icon-192.png" alt=""><b>ZBR 95</b><div class="pds">PLAYER DEVELOPMENT SYSTEM</div><small>Memuat...</small></div>
 <header>
   <div class="judul">Program 30 Hari Zain</div>
   <div class="sub" id="subjudul">Football Transformation Program</div>
@@ -798,6 +800,7 @@ muat(awal);
     var s=jam<11?"Selamat pagi":jam<15?"Selamat siang":jam<18?"Selamat sore":"Selamat malam";
     kiri.innerHTML='<div class="salam">'+s+', Zain &#128075;</div>';
     while(h.firstChild)kiri.appendChild(h.firstChild);
+    var jd=kiri.querySelector(".judul");if(jd)jd.innerHTML='ZBR 95 <span class="pds">PLAYER DEVELOPMENT SYSTEM</span>';
     var av=document.createElement("div");av.className="avatar";av.textContent="Z";
     var pb=document.createElement("button");pb.id="pasangBtn";pb.textContent="Pasang";
     h.appendChild(av);h.appendChild(kiri);h.appendChild(pb);

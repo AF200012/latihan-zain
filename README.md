@@ -1,4 +1,4 @@
-# latihan-zain
+# ZBR 95 · Player Development System
 
 Aplikasi HP Program Latihan Zain (jadwal, video, progres, alat latihan).
 
